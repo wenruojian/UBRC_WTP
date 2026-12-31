@@ -1,2 +1,6 @@
 *.code-workspace
 *测试
+
+# DSH 工作过程中生成的中间文件
+.memsearch/
+.dsh/
